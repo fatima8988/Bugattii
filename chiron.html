@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bugatti Chiron | Exklusiv prestanda</title>
+
+  <link rel="icon" type="image/jpeg" href="logo.jpg">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="chiron.css" />
+</head>
+
+<body>
+  <!-- Header / Navigation (återanvänd din) -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">BUGATTI</h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Hem</a></li>
+        <li><button class="nav-btn" id="openModels">Modeller</button></li>
+        <li><a href="#">Om oss</a></li>
+        <li><a href="#">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="car-hero chiron-hero">
+    <div class="car-hero-text">
+      <span class="badge">CHIRON</span>
+      <h1>Designad för det extrema.</h1>
+      <p>
+        En ikon i modern tid: W16-motor, brutal acceleration och en detaljnivå som känns mer couture än bil.
+      </p>
+
+      <div class="hero-actions">
+        <a class="primary" href="#buy">Köp Chiron</a>
+        <a class="ghost" href="#more">Läs mer</a>
+      </div>
+
+
+      <div class="hero-kpis">
+        <div class="kpi">
+          <span class="kpi-value" data-count="1500">0</span>
+          <span class="kpi-label">hästkrafter</span>
+        </div>
+        <div class="kpi">
+          <span class="kpi-value" data-count="2.4">0</span>
+          <span class="kpi-label">0–100 km/h (s)</span>
+        </div>
+        <div class="kpi">
+          <span class="kpi-value" data-count="420">0</span>
+          <span class="kpi-label">toppfart (km/h)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTENT -->
+  <main class="car-page">
+
+    <!-- quick intro cards -->
+    <section class="split">
+      <div class="panel">
+        <h2>En upplevelse, inte bara en bil</h2>
+        <p>
+          Chiron balanserar lyx och rå kraft. Aerodynamik, materialval och finish är byggda för att se lika
+          självklara ut utanför ett hotell som på bana.
+        </p>
+
+        <div class="feature-grid">
+          <div class="feature">
+            <h3>W16</h3>
+            <p>Motor som låter som framtiden.</p>
+          </div>
+          <div class="feature">
+            <h3>Aerodynamik</h3>
+            <p>Formad för stabilitet i hög fart.</p>
+          </div>
+          <div class="feature">
+            <h3>Lyx</h3>
+            <p>Interiör med fokus på detaljer.</p>
+          </div>
+          <div class="feature">
+            <h3>Ikonstatus</h3>
+            <p>En av världens mest kända hyperbilar.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel panel-image" aria-label="Bildsektion">
+        <img src="whitechiron.jpg" alt="Bugatti Chiron närbild" />
+      </div>
+    </section>
+
+    <section id="more" class="section">
+  <h2>Läs mer</h2>
+
+  <div class="spec-grid">
+    <div class="spec"><span>Design</span><strong>Handbyggd känsla</strong></div>
+    <div class="spec"><span>Material</span><strong>Kolfiber & läder</strong></div>
+    <div class="spec"><span>Teknik</span><strong>Driver modes</strong></div>
+    <div class="spec"><span>Exklusivitet</span><strong>Hyperbil-klass</strong></div>
+  </div>
+    </section>
+
+
+    <!-- SPECS -->
+    <section id="specs" class="section">
+      <h2>Specifikationer</h2>
+
+      <div class="tabs" role="tablist" aria-label="Specifikationer">
+        <button class="tab active" data-tab="performance" role="tab" aria-selected="true">Prestanda</button>
+        <button class="tab" data-tab="engine" role="tab" aria-selected="false">Motor</button>
+        <button class="tab" data-tab="dimensions" role="tab" aria-selected="false">Mått</button>
+      </div>
+
+      <div class="tab-panels">
+        <div class="tab-panel active" id="performance" role="tabpanel">
+          <div class="spec-grid">
+            <div class="spec"><span>Effekt</span><strong>1500 hk</strong></div>
+            <div class="spec"><span>0–100 km/h</span><strong>2.4 s</strong></div>
+            <div class="spec"><span>0–200 km/h</span><strong>~6.5 s</strong></div>
+            <div class="spec"><span>Toppfart</span><strong>420 km/h</strong></div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="engine" role="tabpanel">
+          <div class="spec-grid">
+            <div class="spec"><span>Motor</span><strong>W16, quad-turbo</strong></div>
+            <div class="spec"><span>Vridmoment</span><strong>1600 Nm</strong></div>
+            <div class="spec"><span>Drivning</span><strong>AWD</strong></div>
+            <div class="spec"><span>Växellåda</span><strong>7-steg</strong></div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="dimensions" role="tabpanel">
+          <div class="spec-grid">
+            <div class="spec"><span>Längd</span><strong>~4.54 m</strong></div>
+            <div class="spec"><span>Bredd</span><strong>~2.04 m</strong></div>
+            <div class="spec"><span>Höjd</span><strong>~1.21 m</strong></div>
+            <div class="spec"><span>Vikt</span><strong>~2 ton</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BILDER -->
+    <section id="gallery" class="section">
+      <h2>Galleri</h2>
+
+      <div class="gallery">
+        <button class="shot" data-full="chiron.jpg" aria-label="Öppna bild 1">
+          <img src="rightbugatti.jpg" alt="Bugatti Chiron" />
+        </button>
+
+        <button class="shot" data-full="divo.jpg" aria-label="Öppna bild 2">
+          <img src="blackchiron.jpg" alt="Bugatti detalj" />
+        </button>
+
+        <button class="shot" data-full="veyron.jpg" aria-label="Öppna bild 3">
+          <img src="whitec.jpg" alt="Bugatti i miljö" />
+        </button>
+
+        <button class="shot" data-full="bcc.jpg" aria-label="Öppna bild 4">
+          <img src="bcc.jpg" alt="Chiron närbild" />
+        </button>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section">
+      <h2>Vanliga frågor</h2>
+
+      <div class="accordion">
+        <button class="acc-btn" aria-expanded="false">
+          Varför är Chiron så speciell?
+          <span class="acc-icon">+</span>
+        </button>
+        <div class="acc-panel">
+          <p>
+            Kombinationen av extrem prestanda och lyxig byggkvalitet är ovanlig. Den är lika mycket “statement”
+            som ingenjörskonst.
+          </p>
+        </div>
+
+        <button class="acc-btn" aria-expanded="false">
+          Är det här ett skolprojekt?
+          <span class="acc-icon">+</span>
+        </button>
+        <div class="acc-panel">
+          <p>
+            Japp — men du kan få den att kännas som en riktig produkt-sida med bra typografi, spacing och microinteractions.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="buy" class="section">
+  <h2>Köp / Intresseanmälan</h2>
+  <p style="opacity:.85; margin-bottom:14px;">
+    Fyll i dina uppgifter så kontaktar vi dig (perfekt för skolprojekt – ser proffsigt ut).
+  </p>
+
+  <form class="buy-form">
+    <div class="field">
+      <label for="name">Namn</label>
+      <input id="name" type="text" placeholder="Ditt namn" required>
+    </div>
+
+    <div class="field">
+      <label for="email">E-post</label>
+      <input id="email" type="email" placeholder="namn@example.com" required>
+    </div>
+
+    <div class="field">
+      <label for="phone">Telefon</label>
+      <input id="phone" type="tel" placeholder="+46 ...">
+    </div>
+
+    <div class="field">
+      <label for="msg">Meddelande</label>
+      <textarea id="msg" rows="4" placeholder="Färg, frågor, leverans, etc."></textarea>
+    </div>
+
+    <button class="buy-btn" type="submit">Skicka intresseanmälan</button>
+    <p class="tiny-note">*Detta är en demo (skolprojekt) – inget skickas på riktigt.</p>
+  </form>
+</section>
+
+    <!-- GÅ TILLBAKA -->
+    <section class="section back-row">
+      <a class="back-link" href="index.html#models">← Tillbaka till modeller</a>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Bugatti | Skolprojekt</p>
+  </footer>
+
+  <div class="modal" id="imgModal" aria-hidden="true">
+    <div class="modal-inner" role="dialog" aria-modal="true" aria-label="Bildvisare">
+      <button class="modal-close" id="modalClose" aria-label="Stäng">✕</button>
+      <img id="modalImg" src="" alt="Stor bild" />
+    </div>
+  </div>
+<div class="modal" id="modelsModal" aria-hidden="true">
+  <div class="modal-inner" role="dialog" aria-modal="true" aria-label="Modeller">
+    <div class="modal-header">
+      <h2>Våra modeller</h2>
+      <button class="modal-close" id="closeModels" aria-label="Stäng">✕</button>
+    </div>
+
+    <div class="modal-content">
+      <div class="model-cards modal-cards">
+        <div class="card">
+          <img src="bcc.jpg" alt="Bugatti Chiron">
+          <h3>Bugatti Chiron</h3>
+          <p>1500 hk • 0–100 km/h på 2.4 sek</p>
+          <a href="chiron.html"><button>Läs mer</button></a>
+        </div>
+
+        <div class="card">
+          <img src="bv.jpg" alt="Bugatti Veyron">
+          <h3>Bugatti Veyron</h3>
+          <p>1001 hk • Ikonisk superbil</p>
+          <a href="veyron.html"><button>Läs mer</button></a>
+        </div>
+
+        <div class="card">
+          <img src="bd.jpg" alt="Bugatti Divo">
+          <h3>Bugatti Divo</h3>
+          <p>Extrem prestanda och aerodynamik</p>
+          <a href="divo.html"><button>Läs mer</button></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <script src="chiron.js"></script>
+  <script src="modal.js"></script>
+</body>
+</html>

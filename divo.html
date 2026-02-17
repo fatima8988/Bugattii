@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bugatti Divo | Aerodynamik i fokus</title>
+
+  <link rel="icon" type="image/jpeg" href="logo.jpg">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="divo.css" />
+</head>
+
+<body>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">BUGATTI</h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Hem</a></li>
+        <li><button class="nav-btn" id="openModels">Modeller</button></li>
+        <li><a href="#">Om oss</a></li>
+        <li><a href="#">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="car-hero divo-hero">
+    <div class="car-hero-text">
+      <span class="badge">DIVO</span>
+      <h1>Byggd för kurvor.</h1>
+      <p>
+        Extrem downforce, aggressiv form och en kompromisslös känsla av “track weapon” —
+        men med Bugattis lyx kvar.
+      </p>
+
+      <div class="hero-actions">
+        <a class="primary" href="#buy">Köp Divo</a>
+        <a class="ghost" href="#specs">Se specifikationer</a>
+      </div>
+
+      <div class="hero-kpis">
+        <div class="kpi">
+          <span class="kpi-value" data-count="1500">0</span>
+          <span class="kpi-label">hästkrafter</span>
+        </div>
+        <div class="kpi">
+          <span class="kpi-value" data-count="2.4">0</span>
+          <span class="kpi-label">0–100 km/h (s)</span>
+        </div>
+        <div class="kpi">
+          <span class="kpi-value" data-count="8">0</span>
+          <span class="kpi-label">st (extremt limiterad)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="car-page">
+    <section class="split">
+      <div class="panel">
+        <h2>Aerodynamik först</h2>
+        <p>
+          Divo är “skulpterad” för att bita i asfalten. Den känns mer tajt och fokuserad än många andra hyperbilar.
+        </p>
+
+        <div class="feature-grid">
+          <div class="feature"><h3>Downforce</h3><p>Stabil i hög fart.</p></div>
+          <div class="feature"><h3>Kurvtagning</h3><p>Mer track-fokus.</p></div>
+          <div class="feature"><h3>Design</h3><p>Aggressiv & unik.</p></div>
+          <div class="feature"><h3>Exklusiv</h3><p>Väldigt få byggda.</p></div>
+        </div>
+      </div>
+
+      <div class="panel panel-image">
+        <img src="bd.jpg" alt="Bugatti Divo närbild">
+      </div>
+    </section>
+
+    <section id="specs" class="section">
+      <h2>Specifikationer</h2>
+
+      <div class="tabs">
+        <button class="tab active" data-tab="performance">Prestanda</button>
+        <button class="tab" data-tab="engine">Motor</button>
+        <button class="tab" data-tab="focus">Fokus</button>
+      </div>
+
+      <div class="tab-panels">
+        <div class="tab-panel active" id="performance">
+          <div class="spec-grid">
+            <div class="spec"><span>Effekt</span><strong>1500 hk</strong></div>
+            <div class="spec"><span>0–100 km/h</span><strong>2.4 s</strong></div>
+            <div class="spec"><span>Toppfart</span><strong>~380 km/h</strong></div>
+            <div class="spec"><span>Känsla</span><strong>Track-inspirerad</strong></div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="engine">
+          <div class="spec-grid">
+            <div class="spec"><span>Motor</span><strong>W16, quad-turbo</strong></div>
+            <div class="spec"><span>Drivning</span><strong>AWD</strong></div>
+            <div class="spec"><span>Växellåda</span><strong>7-steg</strong></div>
+            <div class="spec"><span>Vridmoment</span><strong>1600 Nm</strong></div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="focus">
+          <div class="spec-grid">
+            <div class="spec"><span>Aero</span><strong>Maximerad</strong></div>
+            <div class="spec"><span>Kurvor</span><strong>Prioriterad</strong></div>
+            <div class="spec"><span>Exklusivitet</span><strong>Limiterad</strong></div>
+            <div class="spec"><span>Karaktär</span><strong>Skärpt</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Galleri</h2>
+      <div class="gallery">
+        <button class="shot" data-full="divo.jpg"><img src="bluerivo.jpg" alt="Bugatti Divo"></button>
+        <button class="shot" data-full="bd.jpg"><img src="blackdivo.jpg" alt="Divo detalj"></button>
+        <button class="shot" data-full="chiron.jpg"><img src="bd.jpg" alt="Miljöbild"></button>
+        <button class="shot" data-full="veyron.jpg"><img src="divob.jpg" alt="Bugatti"></button>
+      </div>
+    </section>
+
+    <section id="buy" class="section">
+      <h2>Köp / Intresseanmälan</h2>
+      <form class="buy-form">
+        <div class="field">
+          <label for="name">Namn</label>
+          <input id="name" type="text" required>
+        </div>
+        <div class="field">
+          <label for="email">E-post</label>
+          <input id="email" type="email" required>
+        </div>
+        <div class="field">
+          <label for="msg">Meddelande</label>
+          <textarea id="msg" rows="4"></textarea>
+        </div>
+        <button class="buy-btn" type="submit">Skicka intresseanmälan</button>
+        <p class="tiny-note">*Demo (skolprojekt)</p>
+      </form>
+    </section>
+
+    <section class="section back-row">
+      <a class="back-link" href="index.html#models">← Tillbaka till modeller</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Bugatti | Skolprojekt</p>
+  </footer>
+
+  <div class="modal" id="imgModal" aria-hidden="true">
+    <div class="modal-inner" role="dialog" aria-modal="true">
+      <button class="modal-close" id="modalClose">✕</button>
+      <img id="modalImg" src="" alt="Stor bild">
+    </div>
+  </div>
+<div class="modal" id="modelsModal" aria-hidden="true">
+  <div class="modal-inner" role="dialog" aria-modal="true" aria-label="Modeller">
+    <div class="modal-header">
+      <h2>Våra modeller</h2>
+      <button class="modal-close" id="closeModels" aria-label="Stäng">✕</button>
+    </div>
+
+    <div class="modal-content">
+      <div class="model-cards modal-cards">
+        <div class="card">
+          <img src="bcc.jpg" alt="Bugatti Chiron">
+          <h3>Bugatti Chiron</h3>
+          <p>1500 hk • 0–100 km/h på 2.4 sek</p>
+          <a href="chiron.html"><button>Läs mer</button></a>
+        </div>
+
+        <div class="card">
+          <img src="bv.jpg" alt="Bugatti Veyron">
+          <h3>Bugatti Veyron</h3>
+          <p>1001 hk • Ikonisk superbil</p>
+          <a href="veyron.html"><button>Läs mer</button></a>
+        </div>
+
+        <div class="card">
+          <img src="bd.jpg" alt="Bugatti Divo">
+          <h3>Bugatti Divo</h3>
+          <p>Extrem prestanda och aerodynamik</p>
+          <a href="divo.html"><button>Läs mer</button></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <script src="divo.js"></script>
+  <script src="modal.js"></script>
+</body>
+</html>

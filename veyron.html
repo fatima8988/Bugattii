@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bugatti Veyron | Ikonen</title>
+
+  <link rel="icon" type="image/jpeg" href="logo.jpg">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="veyron.css" />
+</head>
+
+<body>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">BUGATTI</h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Hem</a></li>
+        <li><button class="nav-btn" id="openModels">Modeller</button></li>
+        <li><a href="#">Om oss</a></li>
+        <li><a href="#">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="car-hero veyron-hero">
+    <div class="car-hero-text">
+      <span class="badge">VEYRON</span>
+      <h1>Hyperbilen som ändrade allt.</h1>
+      <p>
+        Veyron satte en ny standard: 1000+ hk, brutal stabilitet och en ikonstatus som fortfarande håller.
+      </p>
+
+      <div class="hero-actions">
+        <a class="primary" href="#buy">Köp Veyron</a>
+        <a class="ghost" href="#specs">Se specifikationer</a>
+      </div>
+
+      <div class="hero-kpis">
+        <div class="kpi">
+          <span class="kpi-value" data-count="1001">0</span>
+          <span class="kpi-label">hästkrafter</span>
+        </div>
+        <div class="kpi">
+          <span class="kpi-value" data-count="2.5">0</span>
+          <span class="kpi-label">0–100 km/h (s)</span>
+        </div>
+        <div class="kpi">
+          <span class="kpi-value" data-count="407">0</span>
+          <span class="kpi-label">toppfart (km/h)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="car-page">
+    <section class="split">
+      <div class="panel">
+        <h2>En modern klassiker</h2>
+        <p>
+          Veyron tog “omöjligt” och gjorde det till verklighet. Det är den typen av bil som alltid känns relevant.
+        </p>
+
+        <div class="feature-grid">
+          <div class="feature"><h3>Ikon</h3><p>En milstolpe.</p></div>
+          <div class="feature"><h3>W16</h3><p>Legendarisk motor.</p></div>
+          <div class="feature"><h3>Lyx</h3><p>Superbil + komfort.</p></div>
+          <div class="feature"><h3>Historia</h3><p>Formade en era.</p></div>
+        </div>
+      </div>
+
+      <div class="panel panel-image">
+        <img src="bv.jpg" alt="Bugatti Veyron närbild">
+      </div>
+    </section>
+
+    <section id="specs" class="section">
+      <h2>Specifikationer</h2>
+
+      <div class="tabs">
+        <button class="tab active" data-tab="performance">Prestanda</button>
+        <button class="tab" data-tab="engine">Motor</button>
+        <button class="tab" data-tab="facts">Fakta</button>
+      </div>
+
+      <div class="tab-panels">
+        <div class="tab-panel active" id="performance">
+          <div class="spec-grid">
+            <div class="spec"><span>Effekt</span><strong>1001 hk</strong></div>
+            <div class="spec"><span>0–100 km/h</span><strong>~2.5 s</strong></div>
+            <div class="spec"><span>Toppfart</span><strong>407 km/h</strong></div>
+            <div class="spec"><span>Status</span><strong>Ikon</strong></div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="engine">
+          <div class="spec-grid">
+            <div class="spec"><span>Motor</span><strong>W16, quad-turbo</strong></div>
+            <div class="spec"><span>Drivning</span><strong>AWD</strong></div>
+            <div class="spec"><span>Växellåda</span><strong>7-steg</strong></div>
+            <div class="spec"><span>Vridmoment</span><strong>~1250 Nm</strong></div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="facts">
+          <div class="spec-grid">
+            <div class="spec"><span>Lansering</span><strong>2000-tal</strong></div>
+            <div class="spec"><span>Arv</span><strong>Banade väg</strong></div>
+            <div class="spec"><span>Lyx</span><strong>Grand Tourer-känsla</strong></div>
+            <div class="spec"><span>Samlarbil</span><strong>Hög</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Galleri</h2>
+      <div class="gallery">
+        <button class="shot" data-full="veyron.jpg"><img src="pv.jpg" alt="Bugatti Veyron"></button>
+        <button class="shot" data-full="bv.jpg"><img src="vb.png" alt="Veyron detalj"></button>
+        <button class="shot" data-full="chiron.jpg"><img src="redv.jpg" alt="Bugatti"></button>
+        <button class="shot" data-full="divo.jpg"><img src="blackv.jpg" alt="Bugatti"></button>
+      </div>
+    </section>
+
+    <section id="buy" class="section">
+      <h2>Köp / Intresseanmälan</h2>
+      <form class="buy-form">
+        <div class="field">
+          <label for="name">Namn</label>
+          <input id="name" type="text" required>
+        </div>
+        <div class="field">
+          <label for="email">E-post</label>
+          <input id="email" type="email" required>
+        </div>
+        <div class="field">
+          <label for="msg">Meddelande</label>
+          <textarea id="msg" rows="4"></textarea>
+        </div>
+        <button class="buy-btn" type="submit">Skicka intresseanmälan</button>
+        <p class="tiny-note">*Demo (skolprojekt)</p>
+      </form>
+    </section>
+
+    <section class="section back-row">
+      <a class="back-link" href="index.html#models">← Tillbaka till modeller</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Bugatti | Skolprojekt</p>
+  </footer>
+
+  <div class="modal" id="imgModal" aria-hidden="true">
+    <div class="modal-inner" role="dialog" aria-modal="true">
+      <button class="modal-close" id="modalClose">✕</button>
+      <img id="modalImg" src="" alt="Stor bild">
+    </div>
+  </div>
+<div class="modal" id="modelsModal" aria-hidden="true">
+  <div class="modal-inner" role="dialog" aria-modal="true" aria-label="Modeller">
+    <div class="modal-header">
+      <h2>Våra modeller</h2>
+      <button class="modal-close" id="closeModels" aria-label="Stäng">✕</button>
+    </div>
+
+    <div class="modal-content">
+      <div class="model-cards modal-cards">
+        <div class="card">
+          <img src="bcc.jpg" alt="Bugatti Chiron">
+          <h3>Bugatti Chiron</h3>
+          <p>1500 hk • 0–100 km/h på 2.4 sek</p>
+          <a href="chiron.html"><button>Läs mer</button></a>
+        </div>
+
+        <div class="card">
+          <img src="bv.jpg" alt="Bugatti Veyron">
+          <h3>Bugatti Veyron</h3>
+          <p>1001 hk • Ikonisk superbil</p>
+          <a href="veyron.html"><button>Läs mer</button></a>
+        </div>
+
+        <div class="card">
+          <img src="bd.jpg" alt="Bugatti Divo">
+          <h3>Bugatti Divo</h3>
+          <p>Extrem prestanda och aerodynamik</p>
+          <a href="divo.html"><button>Läs mer</button></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <script src="veyron.js"></script>
+  <script src="modal.js"></script>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bugatti | Om oss & Kontakt</title>
+
+  <link rel="icon" type="image/jpeg" href="logo.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+  <nav class="navbar">
+    <h1 class="logo">BUGATTI</h1>
+    <ul class="nav-links">
+      <li><a href="index.html">Hem</a></li>
+      <li><button class="nav-btn" id="openModels">Modeller</button></li>
+      <li><a href="about-contact.html" class="active-link">Om oss</a></li>
+      <li><a href="#contact">Kontakt</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HERO FRONT -->
+<section class="page-hero">
+  <div class="page-hero-text">
+    <span class="badge">OM OSS</span>
+    <h1>Exklusivitet möter teknik.</h1>
+    <p>
+      Ett skolprojekt inspirerat av Bugattis design, prestanda och premiumkänsla.
+    </p>
+    <div class="hero-actions">
+      <a class="primary" href="#about">Läs om oss</a>
+      <a class="ghost" href="#contact">Kontakta oss</a>
+    </div>
+  </div>
+</section>
+
+<main class="page-wrap">
+
+<!-- OM OSS -->
+<section id="about" class="section">
+  <h2>Om projektet</h2>
+
+  <div class="cards-3">
+    <div class="info-card">
+      <h3>Design</h3>
+      <p>Minimalistisk layout med fokus på kontrast och premiumkänsla.</p>
+    </div>
+    <div class="info-card">
+      <h3>Teknik</h3>
+      <p>HTML, CSS och JavaScript med modals och animationer.</p>
+    </div>
+    <div class="info-card">
+      <h3>Upplevelse</h3>
+      <p>Sticky navbar, popup-modeller och snygg scroll.</p>
+    </div>
+  </div>
+</section>
+
+<!-- KONTAKT -->
+<section class="divider">
+  <h2>Kontakta oss</h2>
+</section>
+
+
+<section id="contact" class="section split">
+  <div class="panel">
+    <h3>Hör av dig</h3>
+    <p>Frågor eller feedback? Skicka ett meddelande.</p>
+
+    <form class="contact-form">
+      <div class="field">
+        <label for="name">Namn</label>
+        <input id="name" type="text" required>
+      </div>
+
+      <div class="field">
+        <label for="email">E-post</label>
+        <input id="email" type="email" required>
+      </div>
+
+      <div class="field">
+        <label for="msg">Meddelande</label>
+        <textarea id="msg" rows="4"></textarea>
+      </div>
+
+      <button class="buy-btn" type="submit">Skicka</button>
+      <p class="tiny-note">*Demo (skolprojekt)</p>
+    </form>
+  </div>
+
+  <div class="panel panel-info">
+    <h3>Information</h3>
+    <p><strong>Projekt:</strong> Bugatti – skolprojekt</p>
+    <p><strong>Teknik:</strong> HTML, CSS, JavaScript</p>
+    <p><strong>Syfte:</strong> Visa design & UX</p>
+  </div>
+</section>
+
+<section class="section back-row">
+  <a class="back-link" href="index.html">← Tillbaka till startsidan</a>
+</section>
+
+</main>
+
+<footer>
+  <p>© 2026 Bugatti | Skolprojekt</p>
+</footer>
+
+<!-- MODELLER POPUP -->
+<div class="modal" id="modelsModal" aria-hidden="true">
+  <div class="modal-inner">
+    <div class="modal-header">
+      <h2>Våra modeller</h2>
+      <button class="modal-close" id="closeModels">✕</button>
+    </div>
+    <div class="modal-content">
+      <div class="model-cards modal-cards">
+        <div class="card">
+          <img src="bcc.jpg">
+          <h3>Chiron</h3>
+          <a href="chiron.html"><button>Läs mer</button></a>
+        </div>
+        <div class="card">
+          <img src="bv.jpg">
+          <h3>Veyron</h3>
+          <a href="veyron.html"><button>Läs mer</button></a>
+        </div>
+        <div class="card">
+          <img src="bd.jpg">
+          <h3>Divo</h3>
+          <a href="divo.html"><button>Läs mer</button></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="modal.js"></script>
+<script>
+  // fake submit
+  const form = document.querySelector(".contact-form");
+  if(form){
+    form.addEventListener("submit", e=>{
+      e.preventDefault();
+      alert("Tack! Meddelandet är skickat (demo).");
+      form.reset();
+    });
+  }
+</script>
+</body>
+</html>

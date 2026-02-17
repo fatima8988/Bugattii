@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bugatti | Exklusiva sportbilar</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/jpeg" href="logo.jpg">
+
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">BUGATTI</h1>
+            <ul class="nav-links">
+                <li><a href="index.html">Hem</a></li>
+                <li><button class="nav-btn" id="openModels">Modeller</button></li>
+                <li><a href="about-contact.html">Om oss</a></li>
+                <li><a href="about-contact.html#contact">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+
+    <!-- Bakgrundsbilder -->
+    <div class="hero-slider">
+        <img src="chiron.jpg" class="active" alt="Bugatti 1">
+        <img src="veyron.jpg" alt="Bugatti 2">
+        <img src="divo.jpg" alt="Bugatti 3">
+    </div>
+
+    <!-- Text ovanpå bilderna -->
+    <div class="hero-text">
+        <h2>Exklusiva sportbilar</h2>
+        <p>Upplev kraft, design och lyx i världsklass.</p>
+        <button id="scrollToModels">Utforska modeller</button>
+
+    </div>
+
+</section>
+
+    <!-- Models section -->
+    <section class="models" id="models">
+        <h2>Våra modeller</h2>
+
+        <div class="model-cards">
+
+            <!-- Bugatti Chiron -->
+            <div class="card">
+                <img src="bcc.jpg" alt="Bugatti Chiron">
+                <h3>Bugatti Chiron</h3>
+                <p>1500 hk • 0–100 km/h på 2.4 sek</p>
+                <a href="chiron.html">
+                    <button>Läs mer</button>
+                </a>
+
+            </div>
+
+            <!-- Bugatti Veyron -->
+            <div class="card">
+                <img src="bv.jpg" alt="Bugatti Veyron">
+                <h3>Bugatti Veyron</h3>
+                <p>1001 hk • Ikonisk superbil</p>
+                <a href="veyron.html">
+                <button>Läs mer</button>
+                </a>
+            </div>
+
+            <!-- Bugatti Divo -->
+            <div class="card">
+                <img src="bd.jpg" alt="Bugatti Divo">
+                <h3>Bugatti Divo</h3>
+                <p>Extrem prestanda och aerodynamik</p>
+                <a href="divo.html">
+                <button>Läs mer</button>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Bugatti | Skolprojekt</p>
+    </footer>
+    <div class="modal" id="modelsModal" aria-hidden="true">
+  <div class="modal-inner" role="dialog" aria-modal="true" aria-label="Modeller">
+    <div class="modal-header">
+      <h2>Våra modeller</h2>
+      <button class="modal-close" id="closeModels" aria-label="Stäng">✕</button>
+    </div>
+
+    <div class="modal-content">
+      <div class="model-cards modal-cards">
+        <!-- Chiron -->
+        <div class="card">
+          <img src="bcc.jpg" alt="Bugatti Chiron">
+          <h3>Bugatti Chiron</h3>
+          <p>1500 hk • 0–100 km/h på 2.4 sek</p>
+          <a href="chiron.html"><button>Läs mer</button></a>
+        </div>
+
+        <!-- Veyron -->
+        <div class="card">
+          <img src="bv.jpg" alt="Bugatti Veyron">
+          <h3>Bugatti Veyron</h3>
+          <p>1001 hk • Ikonisk superbil</p>
+          <a href="veyron.html"><button>Läs mer</button></a>
+        </div>
+
+        <!-- Divo -->
+        <div class="card">
+          <img src="bd.jpg" alt="Bugatti Divo">
+          <h3>Bugatti Divo</h3>
+          <p>Extrem prestanda och aerodynamik</p>
+          <a href="divo.html"><button>Läs mer</button></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+<script src="modal.js"></script>
+</body>
+</html>
